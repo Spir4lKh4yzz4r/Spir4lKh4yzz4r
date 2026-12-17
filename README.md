@@ -4,6 +4,8 @@
     
 ![image](https://64.media.tumblr.com/fc33ccd713b181c7c3506b4b0b111d91/896545e030d38d10-64/s2048x3072/fb45f96f00b401cef17ef34e71ee7ba1f1dcb6bf.pnj)
 
-  always open to cuddles!! ≽^• ˕ • ྀི≼
+  ------------------------------always open to cuddles!! ≽^• ˕ • ྀི≼------------------------------
+
+  ------------------------------⚞`⎚⩊⎚´⚟  ▶︎ •၊၊||၊|။||||| 0:10ᥫ᭡.ִֶָ-------------------------------
   
 ![image](https://64.media.tumblr.com/c6c03ca608145f9735b0c5414c25d200/a7c14f6316f1dc85-f2/s640x960/5982f29020d748d84de18d1be43246948c129558.gifv)
