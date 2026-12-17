@@ -4,4 +4,4 @@
 
   always open to cuddles!! ≽^• ˕ • ྀི≼
   
-![image](https://crithype.com/wp-content/uploads/2026/08/Venom-Instagram-PFP-2-1024x1024.jpg)
+![image](https://64.media.tumblr.com/c6c03ca608145f9735b0c5414c25d200/a7c14f6316f1dc85-f2/s640x960/5982f29020d748d84de18d1be43246948c129558.gifv)
