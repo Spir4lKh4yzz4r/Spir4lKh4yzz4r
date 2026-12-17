@@ -1,8 +1,9 @@
-![image](https://64.media.tumblr.com/cf0a090a77f4f85cac3844a5e28eaf40/bfb4facc92671fba-d7/s1280x1920/252b1b385a406d769f26110741b4ce2d7a9e1f7f.pnj)
 <div aling="center">
     
+![image](https://64.media.tumblr.com/cf0a090a77f4f85cac3844a5e28eaf40/bfb4facc92671fba-d7/s1280x1920/252b1b385a406d769f26110741b4ce2d7a9e1f7f.pnj)
+
+    
 ![image](https://64.media.tumblr.com/c936eae73ff301a8453b058212ea6653/31e38bfcc9ef55db-b7/s400x600/2af3342952ad98e472b53933367359a47336b96e.gifv)
-<div aling="center">
      
   ------------------------------always open to cuddles!! ≽^• ˕ • ྀི≼----------------⚞`⎚⩊⎚´⚟  ▶︎ •၊၊||၊|။||||| 0:10ᥫ᭡  .ִֶָ-------------------------------
   
