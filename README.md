@@ -4,7 +4,6 @@
 
 ![](https://komerev.com/ghpvc/?username=rxkx12&color=blue&label=Clouds)
 
-    
 ![image](https://64.media.tumblr.com/c936eae73ff301a8453b058212ea6653/31e38bfcc9ef55db-b7/s400x600/2af3342952ad98e472b53933367359a47336b96e.gifv)
      
   ------------------------------always open to cuddles!! ≽^• ˕ • ྀི≼----------------⚞`⎚⩊⎚´⚟  ▶︎ •၊၊||၊|။||||| 0:10ᥫ᭡  .ִֶָ-------------------------------
