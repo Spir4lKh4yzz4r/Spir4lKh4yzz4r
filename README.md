@@ -2,7 +2,7 @@
 
   <div aling="center">
     
-![image](https://preview.redd.it/venom-pixel-art-the-logo-and-the-head-are-2-different-v0-dq3ugnx94gv71.jpg?width=640&crop=smart&auto=webp&s=1bf9bea75314d8bd8c9eea66d86dffa6447331b1)
+![image](https://64.media.tumblr.com/fc33ccd713b181c7c3506b4b0b111d91/896545e030d38d10-64/s2048x3072/fb45f96f00b401cef17ef34e71ee7ba1f1dcb6bf.pnj)
 
   always open to cuddles!! ≽^• ˕ • ྀི≼
   
