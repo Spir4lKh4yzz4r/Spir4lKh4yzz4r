@@ -1,5 +1,7 @@
 <p aling="center">
-    
+
+🅓🅔🅒🅞🅡 🅜🅨 🅣🅡🅔🅔 ⊹ ࣪ ˖𓃴₊˚ ❆ 🅓🅔🅒🅞🅡 🅜🅨 🅣🅡🅔🅔 ⊹ ࣪ ˖𓃴₊˚ ❆
+
 ![image](https://64.media.tumblr.com/c6c03ca608145f9735b0c5414c25d200/a7c14f6316f1dc85-f2/s640x960/5982f29020d748d84de18d1be43246948c129558.gifv)
 
 ![](https://komerev.com/ghpvc/?username=rxkx12&color=blue&label=Clouds)
@@ -9,4 +11,4 @@
 ![image](https://64.media.tumblr.com/c6c03ca608145f9735b0c5414c25d200/a7c14f6316f1dc85-f2/s640x960/5982f29020d748d84de18d1be43246948c129558.gifv)
 
 </p>
------always open to cuddles!! ≽^• ˕ • ྀི≼----------------C*H for all ✩°｡🧸𓏲⋆.🧺𖦹 ₊˚ .ִֶָ--
+----- ᗩᒪᘺᗩᖻS ᗩᗷᒪᘿ ᖶᓍ ᑢᑘᕲᕲᒪᘿS !! ----------------C*H for all ✩°｡🧸𓏲⋆.🧺𖦹 ₊˚ .ִֶָ--
