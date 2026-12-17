@@ -1,6 +1,6 @@
 <div aling="center">
   
-![image](https://64.media.tumblr.com/0c761cedecc5b92a683e9e0f1f3bb2ec/a7c14f6316f1dc85-3f/s500x750/a5d820363320f01969818b8fb8a5e4ac45e6950b.gifv)
+![image](https://preview.redd.it/venom-pixel-art-the-logo-and-the-head-are-2-different-v0-dq3ugnx94gv71.jpg?width=640&crop=smart&auto=webp&s=1bf9bea75314d8bd8c9eea66d86dffa6447331b1)
 
   always open to cuddles!! ≽^• ˕ • ྀི≼
   
