@@ -1,3 +1,5 @@
+<div class="centro-fixo">
+
 🅓🅔🅒🅞🅡 🅜🅨 🅣🅡🅔🅔 ⊹ ࣪ ˖𓃴₊˚ ❆
 
 🅦🅞🅦! 🅤'🅡🅔 🅗🅔🅡🅔! 🅦🅔🅛🅒🅞🅜🅔!
@@ -14,7 +16,6 @@
 
 ![image](https://64.media.tumblr.com/63e76d9247fe61ae8be55cec27453dfc/dea62979155b1042-ca/s400x600/0b29becc46dc59fbaaea70cf5a3c19b656c03907.gifv)
 
-𝕿𝖍𝖆𝖓𝖐𝖘 𝖋𝖔𝖗 𝖗𝖊𝖆𝖉𝖎𝖓𝖌! 𓆝 𓆟 𓆞 𓆝 𓆟 
 
 ![image](https://64.media.tumblr.com/13153ed625a4a5fcc3e3e1aff5f298be/dea62979155b1042-e8/s1280x1920/792870e70cc152c3103cb637fc504449df783140.gifv)
 
@@ -34,3 +35,5 @@
 ![image](https://64.media.tumblr.com/63e76d9247fe61ae8be55cec27453dfc/dea62979155b1042-ca/s400x600/0b29becc46dc59fbaaea70cf5a3c19b656c03907.gifv)
 
 𓆝 𓆟 𓆞 𓆝 𓆟𓆝 𓆟 𓆞 𓆝 𓆟𓆝 𓆟 𓆞 𓆝 
+
+<div class="centro-fixo">
