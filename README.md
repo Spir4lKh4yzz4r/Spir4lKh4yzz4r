@@ -1,4 +1,5 @@
-
+<div align="center">
+ 
 ![image](https://64.media.tumblr.com/394ff5cf3b86f8c137e5a42c02545285/dea62979155b1042-c3/s640x960/72624eadad7194c5f0cdb03814b5002642879b7a.gifv)
 
 ★ 𝙝𝙚𝙧𝙚 𝙢𝙮 𝙡𝙞𝙣𝙠❗→ https://myspmwoah.straw.page
@@ -34,3 +35,5 @@
 
 𝖙𝖍𝖆𝖓𝖐 𝖞𝖔𝖚 𝖋𝖔𝖗 𝖞𝖔𝖚𝖗 𝖆𝖙𝖙𝖊𝖓𝖙𝖎𝖔𝖓!!  —𝖘𝖊𝖊 𝖞𝖔𝖚!! 𝖇𝖞𝖊 𝖇𝖞𝖊!! ———
 𓆝 𓆟 𓆞 𓆝 𓆟𓆝 𓆟 𓆞 𓆝 𓆟𓆝 𓆟 𓆞 𓆝 
+
+</div>
