@@ -1,4 +1,4 @@
-<div class="centro-fixo">
+<div class="center">
 
 🅓🅔🅒🅞🅡 🅜🅨 🅣🅡🅔🅔 ⊹ ࣪ ˖𓃴₊˚ ❆
 
@@ -30,10 +30,7 @@
 
 ![image](https://64.media.tumblr.com/63e76d9247fe61ae8be55cec27453dfc/dea62979155b1042-ca/s400x600/0b29becc46dc59fbaaea70cf5a3c19b656c03907.gifv)
 
-𝖙𝖍𝖆𝖓𝖐 𝖞𝖔𝖚 𝖋𝖔𝖗 𝖞𝖔𝖚𝖗 𝖆𝖙𝖙𝖊𝖓𝖙𝖎𝖔𝖓!!  —𝖘𝖊𝖊 𝖞𝖔𝖚!! 𝖇𝖞𝖊 𝖇𝖞𝖊!!
-
-![image](https://64.media.tumblr.com/63e76d9247fe61ae8be55cec27453dfc/dea62979155b1042-ca/s400x600/0b29becc46dc59fbaaea70cf5a3c19b656c03907.gifv)
-
+𝖙𝖍𝖆𝖓𝖐 𝖞𝖔𝖚 𝖋𝖔𝖗 𝖞𝖔𝖚𝖗 𝖆𝖙𝖙𝖊𝖓𝖙𝖎𝖔𝖓!!  —𝖘𝖊𝖊 𝖞𝖔𝖚!! 𝖇𝖞𝖊 𝖇𝖞𝖊!! ———————
 𓆝 𓆟 𓆞 𓆝 𓆟𓆝 𓆟 𓆞 𓆝 𓆟𓆝 𓆟 𓆞 𓆝 
 
-<div class="centro-fixo">
+<div class="center">
