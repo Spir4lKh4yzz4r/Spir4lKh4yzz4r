@@ -7,17 +7,13 @@
 ![image](https://64.media.tumblr.com/394ff5cf3b86f8c137e5a42c02545285/dea62979155b1042-c3/s640x960/72624eadad7194c5f0cdb03814b5002642879b7a.gifv)
 
 𝖆𝖑𝖜𝖆𝖞𝖘 𝖆𝖇𝖑𝖊 𝖙𝖔 𝖈𝖚𝖉! 𝖏𝖚𝖘𝖙 𝖆𝖘𝖐 𝖒𝖊 𝖋𝖎𝖗𝖘𝖙!!
-.
-.
-.
-.
-.
+
+![image](https://64.media.tumblr.com/63e76d9247fe61ae8be55cec27453dfc/dea62979155b1042-ca/s400x600/0b29becc46dc59fbaaea70cf5a3c19b656c03907.gifv)
+
 𝖄𝖔𝖚 𝖈𝖆𝖓 𝖈𝖆𝖑𝖑 𝖒𝖊 𝕶𝖍𝖆𝖞! 𝕴 𝖚𝖘𝖊 𝖆𝖓𝖞 𝖕𝖗𝖔𝖓𝖔𝖚𝖓𝖘. 𝕯𝖔𝖓'𝖙 𝖜𝖔𝖗𝖗𝖞 𝖆𝖇𝖔𝖚𝖙 𝖎𝖙! 𝕴'𝖒 𝖚𝖘𝖚𝖆𝖑𝖑𝖞 𝖘𝖊𝖒𝖎-𝕬𝕱𝕶, 𝖇𝖚𝖙 𝖞𝖔𝖚 𝖈𝖆𝖓 𝖜𝖍𝖎𝖘𝖕𝖊𝖗 𝖒𝖊!
-.
-.
-.
-.
-.
+
+![image](https://64.media.tumblr.com/63e76d9247fe61ae8be55cec27453dfc/dea62979155b1042-ca/s400x600/0b29becc46dc59fbaaea70cf5a3c19b656c03907.gifv)
+
 𝕿𝖍𝖆𝖓𝖐𝖘 𝖋𝖔𝖗 𝖗𝖊𝖆𝖉𝖎𝖓𝖌! 𓆝 𓆟 𓆞 𓆝 𓆟 
 
 ![image](https://64.media.tumblr.com/13153ed625a4a5fcc3e3e1aff5f298be/dea62979155b1042-e8/s1280x1920/792870e70cc152c3103cb637fc504449df783140.gifv)
@@ -26,21 +22,15 @@
   
 ![image](https://64.media.tumblr.com/c6c03ca608145f9735b0c5414c25d200/a7c14f6316f1dc85-f2/s640x960/5982f29020d748d84de18d1be43246948c129558.gifv)
 𝕴'𝖒 𝖏𝖚𝖘𝖙 𝖜𝖆𝖗𝖓𝖎𝖓𝖌 𝖞𝖔𝖚 𝖆𝖇𝖔𝖚𝖙 𝖘𝖔𝖒𝖊𝖙𝖍𝖎𝖓𝖌: 𝖉𝖔𝖓'𝖙 𝖈𝖔𝖕𝖞 𝖒𝖞 𝖜𝖔𝖗𝖐. 𝕿𝖍𝖆𝖙 𝖎𝖓𝖈𝖑𝖚𝖉𝖊𝖘 𝖘𝖐𝖎𝖓𝖘 𝖔𝖗 𝖆𝖗𝖙𝖜𝖔𝖗𝖐. 𝕿𝖍𝖆𝖓𝖐 𝖞𝖔𝖚!
-.
-.
-.
-.
-.
+
+![image](https://64.media.tumblr.com/63e76d9247fe61ae8be55cec27453dfc/dea62979155b1042-ca/s400x600/0b29becc46dc59fbaaea70cf5a3c19b656c03907.gifv)
+
 𝕴𝖋 𝕴 𝖍𝖆𝖛𝖊 𝖙𝖍𝖊 𝖔𝖕𝖕𝖔𝖗𝖙𝖚𝖓𝖎𝖙𝖞, 𝕴 𝖜𝖎𝖑𝖑 𝖕𝖚𝖇𝖑𝖎𝖘𝖍 𝖉𝖗𝖆𝖜𝖎𝖓𝖌𝖘 𝕴'𝖛𝖊 𝖒𝖆𝖉𝖊 𝖗𝖎𝖌𝖍𝖙 𝖍𝖊𝖗𝖊!
-.
-.
-.
-.
-.
+
+![image](https://64.media.tumblr.com/63e76d9247fe61ae8be55cec27453dfc/dea62979155b1042-ca/s400x600/0b29becc46dc59fbaaea70cf5a3c19b656c03907.gifv)
+
 𝖙𝖍𝖆𝖓𝖐 𝖞𝖔𝖚 𝖋𝖔𝖗 𝖞𝖔𝖚𝖗 𝖆𝖙𝖙𝖊𝖓𝖙𝖎𝖔𝖓!!  —𝖘𝖊𝖊 𝖞𝖔𝖚!! 𝖇𝖞𝖊 𝖇𝖞𝖊!!
-.
-.
-.
-.
-.
+
+![image](https://64.media.tumblr.com/63e76d9247fe61ae8be55cec27453dfc/dea62979155b1042-ca/s400x600/0b29becc46dc59fbaaea70cf5a3c19b656c03907.gifv)
+
 𓆝 𓆟 𓆞 𓆝 𓆟𓆝 𓆟 𓆞 𓆝 𓆟𓆝 𓆟 𓆞 𓆝 
