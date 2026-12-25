@@ -1,8 +1,6 @@
 ![image](https://64.media.tumblr.com/63e76d9247fe61ae8be55cec27453dfc/dea62979155b1042-ca/s400x600/0b29becc46dc59fbaaea70cf5a3c19b656c03907.gifv)
 
-𝙝𝙚𝙧𝙚 𝙢𝙮 𝙡𝙞𝙣𝙠❗
-
-(https://myspmwoah.straw.page)
+𝙝𝙚𝙧𝙚 𝙢𝙮 𝙡𝙞𝙣𝙠❗→ https://myspmwoah.straw.page
 
 🅓🅔🅒🅞🅡 🅜🅨 🅣🅡🅔🅔 ⊹ ࣪ ˖𓃴₊˚ ❆
 
