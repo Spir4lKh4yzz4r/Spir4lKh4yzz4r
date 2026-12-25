@@ -24,7 +24,7 @@
 
 ![image](https://64.media.tumblr.com/c936eae73ff301a8453b058212ea6653/31e38bfcc9ef55db-b7/s400x600/2af3342952ad98e472b53933367359a47336b96e.gifv)
   
-![image](https://64.media.tumblr.com/c6c03ca608145f9735b0c5414c25d200/a7c14f6316f1dc85-f2/s640x960/5982f29020d748d84de18d1be43246948c129558.gifv)
+![image](https://64.media.tumblr.com/13153ed625a4a5fcc3e3e1aff5f298be/dea62979155b1042-e8/s1280x1920/792870e70cc152c3103cb637fc504449df783140.gifv)
 𝕴'𝖒 𝖏𝖚𝖘𝖙 𝖜𝖆𝖗𝖓𝖎𝖓𝖌 𝖞𝖔𝖚 𝖆𝖇𝖔𝖚𝖙 𝖘𝖔𝖒𝖊𝖙𝖍𝖎𝖓𝖌: 𝖉𝖔𝖓'𝖙 𝖈𝖔𝖕𝖞 𝖒𝖞 𝖜𝖔𝖗𝖐. 𝕿𝖍𝖆𝖙 𝖎𝖓𝖈𝖑𝖚𝖉𝖊𝖘 𝖘𝖐𝖎𝖓𝖘 𝖔𝖗 𝖆𝖗𝖙𝖜𝖔𝖗𝖐. 𝕿𝖍𝖆𝖓𝖐 𝖞𝖔𝖚!
 
 ![image](https://64.media.tumblr.com/63e76d9247fe61ae8be55cec27453dfc/dea62979155b1042-ca/s400x600/0b29becc46dc59fbaaea70cf5a3c19b656c03907.gifv)
