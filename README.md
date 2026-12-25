@@ -1,5 +1,9 @@
 <div class="center">
 
+𝙝𝙚𝙧𝙚 𝙢𝙮 𝙡𝙞𝙣𝙠❗
+
+(https://myspmwoah.straw.page)
+
 🅓🅔🅒🅞🅡 🅜🅨 🅣🅡🅔🅔 ⊹ ࣪ ˖𓃴₊˚ ❆
 
 🅦🅞🅦! 🅤'🅡🅔 🅗🅔🅡🅔! 🅦🅔🅛🅒🅞🅜🅔!
