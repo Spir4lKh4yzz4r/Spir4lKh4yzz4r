@@ -21,8 +21,6 @@
 
 ![image](https://64.media.tumblr.com/34b5d72836d094e6f5bdc05211e74057/a9a240e291209f6d-14/s540x810/35e9525eb192fe0eea9a265cffbf65715873a10c.gifv)
 
-![image](https://64.media.tumblr.com/13153ed625a4a5fcc3e3e1aff5f298be/dea62979155b1042-e8/s1280x1920/792870e70cc152c3103cb637fc504449df783140.gifv)
-
 ![image](https://64.media.tumblr.com/1d79378f9ee45b9686b670ccf1fcb5e0/9b65f3875cee631c-bd/s1280x1920/efa776c0831374dea805329dcab6711e5822df68.gifv)
 
 ![image](https://64.media.tumblr.com/c936eae73ff301a8453b058212ea6653/31e38bfcc9ef55db-b7/s400x600/2af3342952ad98e472b53933367359a47336b96e.gifv)
