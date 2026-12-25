@@ -1,10 +1,11 @@
-![image](https://64.media.tumblr.com/63e76d9247fe61ae8be55cec27453dfc/dea62979155b1042-ca/s400x600/0b29becc46dc59fbaaea70cf5a3c19b656c03907.gifv)
 
-𝙝𝙚𝙧𝙚 𝙢𝙮 𝙡𝙞𝙣𝙠❗→ https://myspmwoah.straw.page
+![image](https://64.media.tumblr.com/394ff5cf3b86f8c137e5a42c02545285/dea62979155b1042-c3/s640x960/72624eadad7194c5f0cdb03814b5002642879b7a.gifv)
+
+★ 𝙝𝙚𝙧𝙚 𝙢𝙮 𝙡𝙞𝙣𝙠❗→ https://myspmwoah.straw.page
 
 🅓🅔🅒🅞🅡 🅜🅨 🅣🅡🅔🅔 ⊹ ࣪ ˖𓃴₊˚ ❆  ———————————
 
-🅦🅞🅦! 🅤'🅡🅔 🅗🅔🅡🅔! 🅦🅔🅛🅒🅞🅜🅔!
+ ★ 🅦🅞🅦! 🅤'🅡🅔 🅗🅔🅡🅔! 🅦🅔🅛🅒🅞🅜🅔! 
 
 𝖇𝖊𝖘𝖙 𝖛𝖎𝖊𝖜 𝖔𝖓 𝖉𝖊𝖘𝖐𝖙𝖔𝖕, 𝖇𝖚𝖙 𝖘𝖙𝖎𝖑𝖑, 𝖎𝖙 𝖑𝖔𝖔𝖐𝖘 𝖌𝖔𝖔𝖉 𝖔𝖓 𝖒𝖔𝖇𝖎𝖑𝖊! ⁠ᘛ⁠⁐̤⁠ᕐ⁠ᐷ
 
